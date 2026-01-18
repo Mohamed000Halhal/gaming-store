@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ---Meta & Favicon--- -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/Logo.png" type="image/png">
+
+    <!-- ---CSS Files--- -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+
+    <!-- ---Title--- -->
+    <title>Home Page</title>
+
+    <!-- ---Bootstrap CSS & Icons--- -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR SECTION
+    ========================== -->
+    <nav>
+        <div class="home">
+            <nav class="navbar navbar-expand-lg custom-navbar fixed-top shadow-sm">
+                <div class="container d-flex align-items-center">
+
+                    <!-- ---Logo--- -->
+                    <a href="index.html" class="me-2">
+                        <img src="assets/images/Logo.png" style="width: 60px; height: 50px;">
+                    </a>
+
+                    <!-- ---Brand--- -->
+                    <a class="navbar-brand me-3" id="text_logo" href="index.html">
+                        <span>Gaming Store</span>
+                    </a>
+
+                    <!-- ---Mobile Toggle--- -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent" aria-controls="#navbarContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- ---Navbar Content--- -->
+                    <div class="collapse navbar-collapse" id="navbarContent">
+
+                        <!-- ---Links--- -->
+                        <ul class="navbar-nav mb-2 mb-lg-0" style="margin-left: 60px;">
+                            <li class="nav-item"><a class="nav-link" href="concact.html">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                            <!-- ---Shop Dropdown--- -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    prodect
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="assets/pages/product1.html">Gaming-Accessories</a></li>
+                                    <li><a class="dropdown-item" href="assets/pages/product2.html">PC-Setup</a></li>
+                                    <li><a class="dropdown-item" href="assets/pages/product3.html">Simulators-VR</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <!-- ---Right Tools: Search, Profile, Cart--- -->
+                        <div class="d-flex align-items-center " style="width: 400px;">
+
+                            <!-- ---Search Form--- -->
+                            <form class="d-flex flex-grow-1 me-3" role="search">
+                                <input class="form-control flex-grow-1 me-2" type="search" placeholder="Search..."
+                                    aria-label="Search">
+                                <button class="btn btn-outline-success" type="submit">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                            </form>
+
+                            <!-- ---Login Dropdown--- -->
+                            <div class="dropdown me-3">
+                                <button class="btn btn-outline-secondary dropdown-toggle login-btn" type="button"
+                                    id="profileMenu" data-bs-toggle="dropdown">
+                                    <i class="bi bi-person"></i>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="login.html">Login</a></li>
+                                    <li><a class="dropdown-item" href="register.html">Register</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="logout.html">Logout</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- ---Cart--- -->
+                            <a href="cart.html" class="btn btn-outline-primary position-relative cart-btn">
+                                <i class="bi bi-cart"></i>
+                                <span id="cartCount"
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    0
+                                </span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+    </nav>
+
+    <!-- =========================
+         MAIN SECTION
+    ========================== -->
+    <main>
+
+        <!-- ---Carousel--- -->
+        <div id="simpleCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/images/coursorl1.png" class="d-block w-100"
+                        alt="Slide 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/coursorl2.jpg"
+                        class="d-block w-100" alt="Slide 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/coursorl3.jpg" class="d-block w-100" alt="Slide 3">
+                </div>
+            </div>
+
+            <!-- ---Carousel Controls--- -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#simpleCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#simpleCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- ---Best Products Section--- -->
+        <section class="best">
+            <h2>Best Proudct</h2>
+        </section>
+
+        <!-- ---Products Section--- -->
+        <div class="container my-5">
+            <div class="row row-cols-1 row-cols-md-4 g-4">
+
+                <!-- Product 1 -->
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img src="assets/images/All‑in‑One Gaming Accessories Kit.png" class="card-img-top" alt>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">All‑in‑One Gaming Accessories Kit</h5>
+                            <p class="text-muted">$49.99</p>
+                            <button class="btn btn-primary w-100 add-to-cart-btn" data-title="All‑in‑One Gaming Accessories Kit"
+                                data-price="49.99" data-img="assets/images/All‑in‑One Gaming Accessories Kit.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img src="assets/images/GTRACING Gaming Chair.jpg" class="card-img-top" alt>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">GTRACING Gaming Chair</h5>
+                            <p class="text-muted">$29.99</p>
+                            <button class="btn btn-primary w-100 add-to-cart-btn" data-title="GTRACING Gaming Chair"
+                                data-price="29.99" data-img="assets/images/GTRACING Gaming Chair.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img src="assets/images/Sennheiser GSP 600.jpg" class="card-img-top" alt>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Sennheiser GSP 600</h5>
+                            <p class="text-muted">$8</p>
+                            <button class="btn btn-primary w-100 add-to-cart-btn" data-title="Sennheiser GSP 600"
+                                data-price="8" data-img="assets/images/Sennheiser GSP 600.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img src="assets/images/Thrustmaster HOTAS Warthog.jpg" class="card-img-top" alt>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Thrustmaster HOTAS Warthog</h5>
+                            <p class="text-muted">$9.99</p>
+                            <button class="btn btn-primary w-100 add-to-cart-btn" data-title="Thrustmaster HOTAS Warthog"
+                                data-price="9.99" data-img="assets/images/Thrustmaster HOTAS Warthog.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ---Featured Categories Section--- -->
+        <div class="container my-4">
+            <div class="text-center mb-4">
+                <h2>Featured Categories</h2>
+            </div>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+                <!-- Card 1 -->
+                <div class="col">
+                    <div class="text-center p-3 border rounded">
+                        <img src="assets/images/Gaming-Accessories.jpg" class="img-fluid rounded mb-3" alt="">
+                        <h3 class="h5">Gaming-Accessories</h3>
+                        <p>Headsets, Speakers, Mouse & Keyboards, Controllers</p>
+                        <a href="assets/pages/product1.html" class="btn btn-primary">View All</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col">
+                    <div class="text-center p-3 border rounded">
+                        <img src="assets/images/PC-Setup.jpeg" class="img-fluid rounded mb-3"
+                            alt="">
+                        <h3 class="h5">PC-Setup</h3>
+                        <p>Monitors & Gaming PCs</p>
+                        <a href="assets/pages/product2.html" class="btn btn-primary">View All</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col">
+                    <div class="text-center p-3 border rounded">
+                        <img src="assets/images/Simulators-VR.jpg"
+                            class="img-fluid rounded mb-3" alt="">
+                        <h3 class="h5">Simulators-VR</h3>
+                        <p>Joysticks, Gaming Chairs & VR Headsets</p>
+                        <a href="assets/pages/product3.html" class="btn btn-primary">View All</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- =========================
+         FOOTER SECTION
+    ========================== -->
+    <footer>
+        <div class="container py-4">
+            <div class="row align-items-start">
+
+                <!-- ---Column 1: Logo (Left)--- -->
+                <div class="col-md-4 mb-3 text-start">
+                    <img src="assets/images/Logo.png" alt="Logo" class="footer-logo">
+                </div>
+
+                <!-- ---Column 2: Quick Links (Right)--- -->
+                <div class="col-md-4 mb-3 text-end">
+                    <h3>Quick Links</h3>
+                    <a href="services.html" class="footer-link">Services</a>
+                    <a href="about.html" class="footer-link">About</a>
+                    <a href="concact.html" class="footer-link">Contact</a>
+                    <a href="AboutTeam.html" class="footer-link">AboutTeam</a>
+                </div>
+
+                <!-- ---Column 3: Social Media--- -->
+                <div class="col-md-4 mb-3 text-end">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons-wrapper">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ---Footer Copyright--- -->
+            <p class="text-center mt-3">&copy; 2025 Gaming Store. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+
+    <!-- =========================
+         SCRIPTS
+    ========================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/productsShop.js"></script>
+
+</body>
+
+</html>
